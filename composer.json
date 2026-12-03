@@ -1,7 +1,7 @@
 {
     "name": "mugoweb/mugo_i18n",
     "description": "This eZ Publish extension helps you to manage translation.js files.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -10,5 +10,8 @@
     ],
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }

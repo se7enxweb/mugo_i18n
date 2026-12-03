@@ -58,3 +58,5 @@ php extension/mugo_i18n/scripts/create_translation_file.php \
 -X $'#(?:LCB18n::tr|lcb18n)\( *[\\\'|"](.*?)[\\\'|"] *, *[\\\'|"](.*?)[\\\'|"] *[,|\)]#is' > extension/demoextension/translations/fre-CA/translation.new
 
 See php extension/mugo_i18n/scripts/create_translation_file.php -h for all available flags
+
+**Official status:** Officially Approved for Exponential 6.
