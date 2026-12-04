@@ -1,6 +1,6 @@
 {
-    "name": "mugoweb/mugo_i18n",
-    "description": "This eZ Publish extension helps you to manage translation.js files.",
+    "name": "se7enxweb/mugo_i18n",
+    "description": "Helps developers translate their Exponential extensions and build multilingual sites.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
